@@ -1,0 +1,36 @@
+name: 新しい教科書の提案
+description: Shoka の書架に新しい教科書を加えることを提案する
+labels: ["new-book"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 教科書の題名（仮）
+      placeholder: 例 Immunology
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 扱う分野と目的
+      description: 何を、なぜ、この教科書で扱いたいか
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: 想定読者と前提知識
+    validations:
+      required: true
+  - type: textarea
+    id: maintainers
+    attributes:
+      label: 最初の執筆者・メンテナー
+      description: 自分を含め、継続して関われる人（GitHub アカウント）
+  - type: checkboxes
+    id: license
+    attributes:
+      label: ライセンス
+      options:
+        - label: 本文を CC0 1.0 Universal で公開することに同意します
+          required: true
