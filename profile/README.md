@@ -12,6 +12,10 @@ Shoka は、オープンソースの教科書を一冊ずつ独立したリポ�
 | 教科書 | 内容 | 状態 |
 | --- | --- | --- |
 | [『Cancer』](https://github.com/shoka-org/cancer) | がんを、生物学・医学・社会の視点から扱う教科書 | 執筆準備中 |
+| [『AI』](https://github.com/shoka-org/ai) | 知能とは何かから、機械学習・深層学習・生成 AI、安全性と応用までを扱う教科書 | 執筆準備中 |
+| [『科学』](https://github.com/shoka-org/science) | 科学という営みの歴史と、AI・分散化の時代の方法論を扱う教科書 | 執筆準備中 |
+| [『量子』](https://github.com/shoka-org/quantum) | 量子力学の基礎から、量子計算・通信・センシング、耐量子暗号までを扱う教科書 | 執筆準備中 |
+| [『半導体』](https://github.com/shoka-org/semiconductor) | 軌道と化学結合から、デバイス・製造・産業構造と地政学までを扱う教科書 | 執筆準備中 |
 
 ## 参加する
 
